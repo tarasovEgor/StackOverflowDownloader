@@ -1,0 +1,137 @@
+{
+  "items" : [
+    {
+      "questionId" : 38419163,
+      "title" : "Compile error on a Scala project: object _ is not a member of package _",
+      "tags" : [
+        "scala"
+      ],
+      "score" : 2,
+      "isAnswered" : false,
+      "viewCount" : 11647,
+      "link" : "https://stackoverflow.com/questions/38419163/compile-error-on-a-scala-project-object-is-not-a-member-of-package"
+    },
+    {
+      "questionId" : 61609917,
+      "title" : "Jmeter vs Gatling for performance testing 2020",
+      "tags" : [
+        "java",
+        "scala",
+        "jmeter",
+        "gatling"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 4389,
+      "link" : "https://stackoverflow.com/questions/61609917/jmeter-vs-gatling-for-performance-testing-2020"
+    },
+    {
+      "questionId" : 14385633,
+      "title" : "Future[Option] in Scala for-comprehensions",
+      "tags" : [
+        "scala",
+        "future",
+        "for-comprehension",
+        "scala-option"
+      ],
+      "score" : 38,
+      "isAnswered" : true,
+      "viewCount" : 25405,
+      "link" : "https://stackoverflow.com/questions/14385633/futureoption-in-scala-for-comprehensions"
+    },
+    {
+      "questionId" : 48392314,
+      "title" : "Disable IntelliJ inspection from comments",
+      "tags" : [
+        "scala",
+        "intellij-idea"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 1161,
+      "link" : "https://stackoverflow.com/questions/48392314/disable-intellij-inspection-from-comments"
+    },
+    {
+      "questionId" : 31466435,
+      "title" : "How to find source of scala.MatchError?",
+      "tags" : [
+        "string",
+        "scala",
+        "debugging"
+      ],
+      "score" : 7,
+      "isAnswered" : true,
+      "viewCount" : 26675,
+      "link" : "https://stackoverflow.com/questions/31466435/how-to-find-source-of-scala-matcherror"
+    },
+    {
+      "questionId" : 42986645,
+      "title" : "Running Spark-Shell on Windows",
+      "tags" : [
+        "windows",
+        "scala",
+        "apache-spark"
+      ],
+      "score" : 2,
+      "isAnswered" : false,
+      "viewCount" : 8455,
+      "link" : "https://stackoverflow.com/questions/42986645/running-spark-shell-on-windows"
+    },
+    {
+      "questionId" : 55124814,
+      "title" : "Will not attempt to authenticate using SASL (unknown error)",
+      "tags" : [
+        "scala",
+        "apache-spark",
+        "solr"
+      ],
+      "score" : 0,
+      "isAnswered" : false,
+      "viewCount" : 8898,
+      "link" : "https://stackoverflow.com/questions/55124814/will-not-attempt-to-authenticate-using-sasl-unknown-error"
+    },
+    {
+      "questionId" : 25031826,
+      "title" : "TestNG Cannot find class in classpath once a new scala class is added to the suite.xml file",
+      "tags" : [
+        "java",
+        "scala",
+        "eclipse-plugin",
+        "testng"
+      ],
+      "score" : 0,
+      "isAnswered" : false,
+      "viewCount" : 9420,
+      "link" : "https://stackoverflow.com/questions/25031826/testng-cannot-find-class-in-classpath-once-a-new-scala-class-is-added-to-the-sui"
+    },
+    {
+      "questionId" : 58152882,
+      "title" : "Spark SparkOutOfMemoryError despite having each task memory greater than input",
+      "tags" : [
+        "scala",
+        "apache-spark"
+      ],
+      "score" : 0,
+      "isAnswered" : false,
+      "viewCount" : 9797,
+      "link" : "https://stackoverflow.com/questions/58152882/spark-sparkoutofmemoryerror-despite-having-each-task-memory-greater-than-input"
+    },
+    {
+      "questionId" : 5676301,
+      "title" : "Scala - Currying and default arguments",
+      "tags" : [
+        "scala",
+        "arguments",
+        "default-value",
+        "currying"
+      ],
+      "score" : 11,
+      "isAnswered" : true,
+      "viewCount" : 5024,
+      "link" : "https://stackoverflow.com/questions/5676301/scala-currying-and-default-arguments"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 280
+}

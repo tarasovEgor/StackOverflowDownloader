@@ -1,0 +1,143 @@
+{
+  "items" : [
+    {
+      "questionId" : 77769670,
+      "title" : "Is there a way to transform a Tuple of Resources into a Resource of Tuple?",
+      "tags" : [
+        "scala",
+        "shapeless",
+        "scala-cats",
+        "scala-3",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 258,
+      "link" : "https://stackoverflow.com/questions/77769670/is-there-a-way-to-transform-a-tuple-of-resources-into-a-resource-of-tuple"
+    },
+    {
+      "questionId" : 77943430,
+      "title" : "How to make cancellable timeout callback?",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "cats-effect",
+        "fs2"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 139,
+      "link" : "https://stackoverflow.com/questions/77943430/how-to-make-cancellable-timeout-callback"
+    },
+    {
+      "questionId" : 74601647,
+      "title" : "Contextbound &quot;Temporal&quot; causes: &quot;Cannot resolve symbol flatMap&quot;",
+      "tags" : [
+        "scala",
+        "implicit",
+        "scala-cats",
+        "for-comprehension",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 194,
+      "link" : "https://stackoverflow.com/questions/74601647/contextbound-temporal-causes-cannot-resolve-symbol-flatmap"
+    },
+    {
+      "questionId" : 77938901,
+      "title" : "What are some FS2 Error Hanlding Practices?",
+      "tags" : [
+        "scala",
+        "cats-effect",
+        "fs2"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 321,
+      "link" : "https://stackoverflow.com/questions/77938901/what-are-some-fs2-error-hanlding-practices"
+    },
+    {
+      "questionId" : 77880719,
+      "title" : "Cats Effect 3 Mutex unexpected behaviour",
+      "tags" : [
+        "scala",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 159,
+      "link" : "https://stackoverflow.com/questions/77880719/cats-effect-3-mutex-unexpected-behaviour"
+    },
+    {
+      "questionId" : 77744472,
+      "title" : "Given `() =&gt; IO[T]`, can I obtain `IO[() =&gt; T]`?",
+      "tags" : [
+        "scala",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 87,
+      "link" : "https://stackoverflow.com/questions/77744472/given-iot-can-i-obtain-io-t"
+    },
+    {
+      "questionId" : 77674891,
+      "title" : "fs2: How to do something once the stream is started (&quot;doOnSubscribe&quot;)?",
+      "tags" : [
+        "scala",
+        "cats-effect",
+        "fs2"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 432,
+      "link" : "https://stackoverflow.com/questions/77674891/fs2-how-to-do-something-once-the-stream-is-started-doonsubscribe"
+    },
+    {
+      "questionId" : 77614271,
+      "title" : "Scala cats.Random",
+      "tags" : [
+        "scala",
+        "scala-3",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 314,
+      "link" : "https://stackoverflow.com/questions/77614271/scala-cats-random"
+    },
+    {
+      "questionId" : 77286426,
+      "title" : "How to synchronize a bunch of effects in only one thread at a time",
+      "tags" : [
+        "multithreading",
+        "scala",
+        "functional-programming",
+        "scala-cats",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 98,
+      "link" : "https://stackoverflow.com/questions/77286426/how-to-synchronize-a-bunch-of-effects-in-only-one-thread-at-a-time"
+    },
+    {
+      "questionId" : 77070599,
+      "title" : "How to avoid a race condition when using cats-effect based workers?",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "scala-3",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 609,
+      "link" : "https://stackoverflow.com/questions/77070599/how-to-avoid-a-race-condition-when-using-cats-effect-based-workers"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 280
+}

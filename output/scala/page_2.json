@@ -1,0 +1,142 @@
+{
+  "items" : [
+    {
+      "questionId" : 79944192,
+      "title" : "In a Play JSON JsObject, recursively replace the values of each JSON key containing a given substring",
+      "tags" : [
+        "json",
+        "scala",
+        "playframework",
+        "play-json"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 60,
+      "link" : "https://stackoverflow.com/questions/79944192/in-a-play-json-jsobject-recursively-replace-the-values-of-each-json-key-contain"
+    },
+    {
+      "questionId" : 79894553,
+      "title" : "Can a reference to a function cause a memory leak",
+      "tags" : [
+        "scala"
+      ],
+      "score" : 2,
+      "isAnswered" : false,
+      "viewCount" : 112,
+      "link" : "https://stackoverflow.com/questions/79894553/can-a-reference-to-a-function-cause-a-memory-leak"
+    },
+    {
+      "questionId" : 8301947,
+      "title" : "What is the difference between JavaConverters and JavaConversions in Scala?",
+      "tags" : [
+        "scala",
+        "scala-collections",
+        "scala-java-interop"
+      ],
+      "score" : 209,
+      "isAnswered" : true,
+      "viewCount" : 57326,
+      "link" : "https://stackoverflow.com/questions/8301947/what-is-the-difference-between-javaconverters-and-javaconversions-in-scala"
+    },
+    {
+      "questionId" : 16918956,
+      "title" : "Convert a Java Map with Collection values to a Scala Map with Set values",
+      "tags" : [
+        "java",
+        "scala",
+        "type-conversion",
+        "scala-collections",
+        "scala-java-interop"
+      ],
+      "score" : 52,
+      "isAnswered" : true,
+      "viewCount" : 53564,
+      "link" : "https://stackoverflow.com/questions/16918956/convert-a-java-map-with-collection-values-to-a-scala-map-with-set-values"
+    },
+    {
+      "questionId" : 79941961,
+      "title" : "How to get a Scala singleton object from its fully qualified name using Scala reflection",
+      "tags" : [
+        "scala",
+        "reflection",
+        "scala-2.13"
+      ],
+      "score" : 2,
+      "isAnswered" : true,
+      "viewCount" : 142,
+      "link" : "https://stackoverflow.com/questions/79941961/how-to-get-a-scala-singleton-object-from-its-fully-qualified-name-using-scala-re"
+    },
+    {
+      "questionId" : 14728800,
+      "title" : "How to get all instances of a given class/trait with Scala reflect? All refs to a given instance?",
+      "tags" : [
+        "scala",
+        "reflection",
+        "instance",
+        "scala-2.10"
+      ],
+      "score" : 2,
+      "isAnswered" : true,
+      "viewCount" : 1527,
+      "link" : "https://stackoverflow.com/questions/14728800/how-to-get-all-instances-of-a-given-class-trait-with-scala-reflect-all-refs-to"
+    },
+    {
+      "questionId" : 52054884,
+      "title" : "How to access a Scala object instance given its full qualified name?",
+      "tags" : [
+        "scala",
+        "reflection",
+        "singleton",
+        "companion-object"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 1852,
+      "link" : "https://stackoverflow.com/questions/52054884/how-to-access-a-scala-object-instance-given-its-full-qualified-name"
+    },
+    {
+      "questionId" : 79918033,
+      "title" : "Does slick-pg support this PostgreSQL feature?",
+      "tags" : [
+        "postgresql",
+        "scala",
+        "slick",
+        "upsert",
+        "slick-pg"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 112,
+      "link" : "https://stackoverflow.com/questions/79918033/does-slick-pg-support-this-postgresql-feature"
+    },
+    {
+      "questionId" : 42032303,
+      "title" : "How do I use a Maven BOM (bill of materials) to manage my dependencies in SBT?",
+      "tags" : [
+        "scala",
+        "sbt",
+        "maven-bom"
+      ],
+      "score" : 18,
+      "isAnswered" : true,
+      "viewCount" : 4740,
+      "link" : "https://stackoverflow.com/questions/42032303/how-do-i-use-a-maven-bom-bill-of-materials-to-manage-my-dependencies-in-sbt"
+    },
+    {
+      "questionId" : 57321416,
+      "title" : "Spark specify multiple logical condition in where clause of spark dataframe",
+      "tags" : [
+        "scala",
+        "apache-spark",
+        "apache-spark-sql"
+      ],
+      "score" : 0,
+      "isAnswered" : false,
+      "viewCount" : 10981,
+      "link" : "https://stackoverflow.com/questions/57321416/spark-specify-multiple-logical-condition-in-where-clause-of-spark-dataframe"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 280
+}

@@ -1,0 +1,136 @@
+{
+  "items" : [
+    {
+      "questionId" : 79898985,
+      "title" : "Prefix many ZIO-HTTP Endpoint Declarations with &quot;api&quot;",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-http"
+      ],
+      "score" : 3,
+      "isAnswered" : true,
+      "viewCount" : 87,
+      "link" : "https://stackoverflow.com/questions/79898985/prefix-many-zio-http-endpoint-declarations-with-api"
+    },
+    {
+      "questionId" : 79827421,
+      "title" : "Create a integrated test with ZIO and Quill",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-test"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 66,
+      "link" : "https://stackoverflow.com/questions/79827421/create-a-integrated-test-with-zio-and-quill"
+    },
+    {
+      "questionId" : 79736168,
+      "title" : "How do you pass any type of object from the CtxOut in a HandlerAspect down to a Handler?",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-http"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 105,
+      "link" : "https://stackoverflow.com/questions/79736168/how-do-you-pass-any-type-of-object-from-the-ctxout-in-a-handleraspect-down-to-a"
+    },
+    {
+      "questionId" : 59152789,
+      "title" : "ZIO, Provide environment from Effect",
+      "tags" : [
+        "scala",
+        "zio"
+      ],
+      "score" : 2,
+      "isAnswered" : true,
+      "viewCount" : 502,
+      "link" : "https://stackoverflow.com/questions/59152789/zio-provide-environment-from-effect"
+    },
+    {
+      "questionId" : 79579763,
+      "title" : "ZIO timeout not timing out even with disconnect",
+      "tags" : [
+        "scala",
+        "timeout",
+        "zio"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 150,
+      "link" : "https://stackoverflow.com/questions/79579763/zio-timeout-not-timing-out-even-with-disconnect"
+    },
+    {
+      "questionId" : 79191222,
+      "title" : "Use ZIO Quill to conditionally clear or retain a column while updating multiple other columns",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-quill"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 155,
+      "link" : "https://stackoverflow.com/questions/79191222/use-zio-quill-to-conditionally-clear-or-retain-a-column-while-updating-multiple"
+    },
+    {
+      "questionId" : 79426489,
+      "title" : "Need help implementing grpc pub/sub using zio",
+      "tags" : [
+        "scala",
+        "grpc",
+        "zio"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 108,
+      "link" : "https://stackoverflow.com/questions/79426489/need-help-implementing-grpc-pub-sub-using-zio"
+    },
+    {
+      "questionId" : 79426096,
+      "title" : "zio-http, access to Request object inside of implementHandler",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-http"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 157,
+      "link" : "https://stackoverflow.com/questions/79426096/zio-http-access-to-request-object-inside-of-implementhandler"
+    },
+    {
+      "questionId" : 79361957,
+      "title" : "How to handle error for web service in Endpoint in zio-http-3",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-http"
+      ],
+      "score" : 2,
+      "isAnswered" : false,
+      "viewCount" : 170,
+      "link" : "https://stackoverflow.com/questions/79361957/how-to-handle-error-for-web-service-in-endpoint-in-zio-http-3"
+    },
+    {
+      "questionId" : 79288909,
+      "title" : "Read from multiple files and merge them in a stream by condition",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-streams"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 73,
+      "link" : "https://stackoverflow.com/questions/79288909/read-from-multiple-files-and-merge-them-in-a-stream-by-condition"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 280
+}

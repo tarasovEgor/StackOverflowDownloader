@@ -1,0 +1,141 @@
+{
+  "items" : [
+    {
+      "questionId" : 77659777,
+      "title" : "Need to remove Akka Framework from project due to licensing changes",
+      "tags" : [
+        "java",
+        "scala",
+        "akka",
+        "scalaz",
+        "zio"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 1047,
+      "link" : "https://stackoverflow.com/questions/77659777/need-to-remove-akka-framework-from-project-due-to-licensing-changes"
+    },
+    {
+      "questionId" : 78409678,
+      "title" : "Generating Tapir docs with OpenAPIDocsInterpreter for ZIO ZServerEndpoints",
+      "tags" : [
+        "scala",
+        "zio",
+        "tapir"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 125,
+      "link" : "https://stackoverflow.com/questions/78409678/generating-tapir-docs-with-openapidocsinterpreter-for-zio-zserverendpoints"
+    },
+    {
+      "questionId" : 78354389,
+      "title" : "Can&#39;t test ZIO HTTP client with exponential retry by advancing TestClock",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-test",
+        "zio-http"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 368,
+      "link" : "https://stackoverflow.com/questions/78354389/cant-test-zio-http-client-with-exponential-retry-by-advancing-testclock"
+    },
+    {
+      "questionId" : 78385738,
+      "title" : "ZIO: union 3 Console effects",
+      "tags" : [
+        "scala",
+        "zio"
+      ],
+      "score" : 0,
+      "isAnswered" : false,
+      "viewCount" : 93,
+      "link" : "https://stackoverflow.com/questions/78385738/zio-union-3-console-effects"
+    },
+    {
+      "questionId" : 78341967,
+      "title" : "ZIO#memoize inside a service",
+      "tags" : [
+        "scala",
+        "memoization",
+        "zio"
+      ],
+      "score" : 0,
+      "isAnswered" : false,
+      "viewCount" : 175,
+      "link" : "https://stackoverflow.com/questions/78341967/ziomemoize-inside-a-service"
+    },
+    {
+      "questionId" : 78343066,
+      "title" : "ZIO doesn&#39;t allow to test effect with retry Schedule.exponential",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-test"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 326,
+      "link" : "https://stackoverflow.com/questions/78343066/zio-doesnt-allow-to-test-effect-with-retry-schedule-exponential"
+    },
+    {
+      "questionId" : 78180312,
+      "title" : "ZIO Test does not allow define val inside suite?",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-test"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 100,
+      "link" : "https://stackoverflow.com/questions/78180312/zio-test-does-not-allow-define-val-inside-suite"
+    },
+    {
+      "questionId" : 78072668,
+      "title" : "ZIO Test TestAspect: Avoid @@ to all test",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-test"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 317,
+      "link" : "https://stackoverflow.com/questions/78072668/zio-test-testaspect-avoid-to-all-test"
+    },
+    {
+      "questionId" : 78095211,
+      "title" : "ZIO Quill: Can&#39;t find implicit SchemaMeta for type models.Pet",
+      "tags" : [
+        "scala",
+        "implicit-conversion",
+        "implicit",
+        "zio",
+        "zio-quill"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 406,
+      "link" : "https://stackoverflow.com/questions/78095211/zio-quill-cant-find-implicit-schemameta-for-type-models-pet"
+    },
+    {
+      "questionId" : 78015846,
+      "title" : "How to recreate ZIO layers in tests?",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-test"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 446,
+      "link" : "https://stackoverflow.com/questions/78015846/how-to-recreate-zio-layers-in-tests"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 280
+}

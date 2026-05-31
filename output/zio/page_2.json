@@ -1,0 +1,139 @@
+{
+  "items" : [
+    {
+      "questionId" : 79244089,
+      "title" : "zio-http and Tapir: provide layers globally",
+      "tags" : [
+        "scala",
+        "scala-3",
+        "zio",
+        "tapir",
+        "zio-http"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 199,
+      "link" : "https://stackoverflow.com/questions/79244089/zio-http-and-tapir-provide-layers-globally"
+    },
+    {
+      "questionId" : 74335827,
+      "title" : "Quill can&#39;t find case class property",
+      "tags" : [
+        "scala",
+        "macros",
+        "abstract-syntax-tree",
+        "zio",
+        "zio-quill"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 457,
+      "link" : "https://stackoverflow.com/questions/74335827/quill-cant-find-case-class-property"
+    },
+    {
+      "questionId" : 74146907,
+      "title" : "Compare ZonedDateTime in ZIO Quill",
+      "tags" : [
+        "scala",
+        "zio",
+        "zio-quill"
+      ],
+      "score" : 2,
+      "isAnswered" : true,
+      "viewCount" : 787,
+      "link" : "https://stackoverflow.com/questions/74146907/compare-zoneddatetime-in-zio-quill"
+    },
+    {
+      "questionId" : 79032872,
+      "title" : "Understanding ZIO.Schedule",
+      "tags" : [
+        "scala",
+        "scheduling",
+        "zio"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 227,
+      "link" : "https://stackoverflow.com/questions/79032872/understanding-zio-schedule"
+    },
+    {
+      "questionId" : 75931059,
+      "title" : "In ZIO what’s the difference between flatMap and zipRight?",
+      "tags" : [
+        "scala",
+        "zio"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 413,
+      "link" : "https://stackoverflow.com/questions/75931059/in-zio-what-s-the-difference-between-flatmap-and-zipright"
+    },
+    {
+      "questionId" : 61541247,
+      "title" : "Mocking any value as input parameter with ZIO Test",
+      "tags" : [
+        "scala",
+        "mocking",
+        "zio",
+        "zio-test"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 1264,
+      "link" : "https://stackoverflow.com/questions/61541247/mocking-any-value-as-input-parameter-with-zio-test"
+    },
+    {
+      "questionId" : 78872126,
+      "title" : "Zio: how to use a timeout when acquiring a resource",
+      "tags" : [
+        "scala",
+        "zio"
+      ],
+      "score" : 2,
+      "isAnswered" : false,
+      "viewCount" : 97,
+      "link" : "https://stackoverflow.com/questions/78872126/zio-how-to-use-a-timeout-when-acquiring-a-resource"
+    },
+    {
+      "questionId" : 78818249,
+      "title" : "ZIO: apply ZLayers to a Runtime manually (without a bootstrap method)",
+      "tags" : [
+        "scala",
+        "zio"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 161,
+      "link" : "https://stackoverflow.com/questions/78818249/zio-apply-zlayers-to-a-runtime-manually-without-a-bootstrap-method"
+    },
+    {
+      "questionId" : 78690956,
+      "title" : "ZIO fiber exception lost parent stacktrace on top level catchAll",
+      "tags" : [
+        "scala",
+        "continuations",
+        "zio",
+        "fibers"
+      ],
+      "score" : 2,
+      "isAnswered" : false,
+      "viewCount" : 209,
+      "link" : "https://stackoverflow.com/questions/78690956/zio-fiber-exception-lost-parent-stacktrace-on-top-level-catchall"
+    },
+    {
+      "questionId" : 78597238,
+      "title" : "When to use ZIO environment vs constructor arguments",
+      "tags" : [
+        "scala",
+        "zio"
+      ],
+      "score" : 3,
+      "isAnswered" : true,
+      "viewCount" : 489,
+      "link" : "https://stackoverflow.com/questions/78597238/when-to-use-zio-environment-vs-constructor-arguments"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 280
+}

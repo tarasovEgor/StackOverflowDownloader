@@ -1,0 +1,143 @@
+{
+  "items" : [
+    {
+      "questionId" : 79945895,
+      "title" : "Cats Effect: shared `mutable.Map` stays empty after `parUnorderedTraverse`",
+      "tags" : [
+        "scala",
+        "parallel-processing",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 74,
+      "link" : "https://stackoverflow.com/questions/79945895/cats-effect-shared-mutable-map-stays-empty-after-parunorderedtraverse"
+    },
+    {
+      "questionId" : 79586436,
+      "title" : "AWS Lambda not works with Cats Effect IO (Scala)",
+      "tags" : [
+        "scala",
+        "aws-lambda",
+        "scala-cats",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 106,
+      "link" : "https://stackoverflow.com/questions/79586436/aws-lambda-not-works-with-cats-effect-io-scala"
+    },
+    {
+      "questionId" : 79579548,
+      "title" : "Scala Http4s: combine 2 AuthMiddleware",
+      "tags" : [
+        "scala",
+        "cats-effect",
+        "http4s"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 78,
+      "link" : "https://stackoverflow.com/questions/79579548/scala-http4s-combine-2-authmiddleware"
+    },
+    {
+      "questionId" : 59657203,
+      "title" : "Doobie - lifting arbitrary effect into ConnectionIO",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "cats-effect",
+        "doobie"
+      ],
+      "score" : 6,
+      "isAnswered" : true,
+      "viewCount" : 4529,
+      "link" : "https://stackoverflow.com/questions/59657203/doobie-lifting-arbitrary-effect-into-connectionio"
+    },
+    {
+      "questionId" : 79324351,
+      "title" : "How to rollback a skunk transaction for integration tests? (missing implicit Origin)",
+      "tags" : [
+        "scala",
+        "transactions",
+        "scalatest",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 69,
+      "link" : "https://stackoverflow.com/questions/79324351/how-to-rollback-a-skunk-transaction-for-integration-tests-missing-implicit-ori"
+    },
+    {
+      "questionId" : 79032138,
+      "title" : "Scala Type of Extended Generic Type is not resolved by the Compiler",
+      "tags" : [
+        "scala",
+        "type-systems",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 68,
+      "link" : "https://stackoverflow.com/questions/79032138/scala-type-of-extended-generic-type-is-not-resolved-by-the-compiler"
+    },
+    {
+      "questionId" : 78973747,
+      "title" : "scala tapir test IO endpoint",
+      "tags" : [
+        "scala",
+        "testing",
+        "cats-effect",
+        "tapir"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 106,
+      "link" : "https://stackoverflow.com/questions/78973747/scala-tapir-test-io-endpoint"
+    },
+    {
+      "questionId" : 78872562,
+      "title" : "What&#39;s the difference between Ref and AtomicCell of Cats Effect 3?",
+      "tags" : [
+        "scala",
+        "cats-effect"
+      ],
+      "score" : 2,
+      "isAnswered" : true,
+      "viewCount" : 319,
+      "link" : "https://stackoverflow.com/questions/78872562/whats-the-difference-between-ref-and-atomiccell-of-cats-effect-3"
+    },
+    {
+      "questionId" : 78849622,
+      "title" : "FS2 who to do a onCancelWith",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "cats-effect",
+        "fs2"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 99,
+      "link" : "https://stackoverflow.com/questions/78849622/fs2-who-to-do-a-oncancelwith"
+    },
+    {
+      "questionId" : 78668830,
+      "title" : "How can I update a variable within my Http4s service every set interval of time?",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "cats-effect",
+        "http4s",
+        "fs2"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 147,
+      "link" : "https://stackoverflow.com/questions/78668830/how-can-i-update-a-variable-within-my-http4s-service-every-set-interval-of-time"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 282
+}

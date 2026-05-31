@@ -1,0 +1,141 @@
+{
+  "items" : [
+    {
+      "questionId" : 78558491,
+      "title" : "Why cats-effect memoize requires Concurrent instance?",
+      "tags" : [
+        "scala",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 178,
+      "link" : "https://stackoverflow.com/questions/78558491/why-cats-effect-memoize-requires-concurrent-instance"
+    },
+    {
+      "questionId" : 78521581,
+      "title" : "I use Scala 3.3.3 and would like to test a small program using import cats.kernel.laws.IsEq - I get this error: laws is not a member of cats.kernel",
+      "tags" : [
+        "scala",
+        "typeclass",
+        "scala-cats",
+        "scala-3",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : false,
+      "viewCount" : 77,
+      "link" : "https://stackoverflow.com/questions/78521581/i-use-scala-3-3-3-and-would-like-to-test-a-small-program-using-import-cats-kerne"
+    },
+    {
+      "questionId" : 78312126,
+      "title" : "Where Is The Implementation for Traverse[IO]",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 110,
+      "link" : "https://stackoverflow.com/questions/78312126/where-is-the-implementation-for-traverseio"
+    },
+    {
+      "questionId" : 78156124,
+      "title" : "How to call Cats typeclass method without specifying it explicitly?",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "cats-effect"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 99,
+      "link" : "https://stackoverflow.com/questions/78156124/how-to-call-cats-typeclass-method-without-specifying-it-explicitly"
+    },
+    {
+      "questionId" : 78171708,
+      "title" : "Handling Exceptions in Scala FS2 Stream Transformation flow",
+      "tags" : [
+        "scala",
+        "scala-cats",
+        "cats-effect",
+        "fs2"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 173,
+      "link" : "https://stackoverflow.com/questions/78171708/handling-exceptions-in-scala-fs2-stream-transformation-flow"
+    },
+    {
+      "questionId" : 78131858,
+      "title" : "Use Cats Effect Ref as a cache - Part 2",
+      "tags" : [
+        "scala",
+        "functional-programming",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 278,
+      "link" : "https://stackoverflow.com/questions/78131858/use-cats-effect-ref-as-a-cache-part-2"
+    },
+    {
+      "questionId" : 78130526,
+      "title" : "Use Cats Effect Ref as a cache",
+      "tags" : [
+        "scala",
+        "functional-programming",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 604,
+      "link" : "https://stackoverflow.com/questions/78130526/use-cats-effect-ref-as-a-cache"
+    },
+    {
+      "questionId" : 78104626,
+      "title" : "Resource.fromAutoCloseable not invoking the inside action",
+      "tags" : [
+        "scala",
+        "io",
+        "scala-cats",
+        "cats-effect"
+      ],
+      "score" : 2,
+      "isAnswered" : false,
+      "viewCount" : 81,
+      "link" : "https://stackoverflow.com/questions/78104626/resource-fromautocloseable-not-invoking-the-inside-action"
+    },
+    {
+      "questionId" : 78099625,
+      "title" : "how to implement error handling with doobie",
+      "tags" : [
+        "scala",
+        "cats-effect",
+        "doobie"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 208,
+      "link" : "https://stackoverflow.com/questions/78099625/how-to-implement-error-handling-with-doobie"
+    },
+    {
+      "questionId" : 78001157,
+      "title" : "is it a bad practice to map a suspended effect with an impure function?",
+      "tags" : [
+        "scala",
+        "functional-programming",
+        "scala-cats",
+        "cats-effect"
+      ],
+      "score" : 3,
+      "isAnswered" : true,
+      "viewCount" : 108,
+      "link" : "https://stackoverflow.com/questions/78001157/is-it-a-bad-practice-to-map-a-suspended-effect-with-an-impure-function"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 280
+}

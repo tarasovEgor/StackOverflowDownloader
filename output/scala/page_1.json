@@ -1,0 +1,134 @@
+{
+  "items" : [
+    {
+      "questionId" : 79946936,
+      "title" : "Combining F-bound polymorphism with inheritance in Scala",
+      "tags" : [
+        "scala",
+        "inheritance",
+        "f-bounded-polymorphism"
+      ],
+      "score" : 3,
+      "isAnswered" : true,
+      "viewCount" : 97,
+      "link" : "https://stackoverflow.com/questions/79946936/combining-f-bound-polymorphism-with-inheritance-in-scala"
+    },
+    {
+      "questionId" : 67210723,
+      "title" : "Scala Spark RDD error : java.lang.ClassCastException: cannot assign instance of java.lang.invoke.SerializedLambda",
+      "tags" : [
+        "scala",
+        "apache-spark",
+        "pyspark",
+        "apache-spark-sql",
+        "rdd"
+      ],
+      "score" : 9,
+      "isAnswered" : false,
+      "viewCount" : 10800,
+      "link" : "https://stackoverflow.com/questions/67210723/scala-spark-rdd-error-java-lang-classcastexception-cannot-assign-instance-of"
+    },
+    {
+      "questionId" : 79948819,
+      "title" : "Cannot time travel Delta table to version 0 Available versions: 2429 ... 2513",
+      "tags" : [
+        "python",
+        "scala"
+      ],
+      "score" : -4,
+      "isAnswered" : false,
+      "viewCount" : 43,
+      "link" : "https://stackoverflow.com/questions/79948819/cannot-time-travel-delta-table-to-version-0-available-versions-2429-2513"
+    },
+    {
+      "questionId" : 34755432,
+      "title" : "How to traverse an n-ary tree as an iterator or stream",
+      "tags" : [
+        "scala"
+      ],
+      "score" : 3,
+      "isAnswered" : true,
+      "viewCount" : 763,
+      "link" : "https://stackoverflow.com/questions/34755432/how-to-traverse-an-n-ary-tree-as-an-iterator-or-stream"
+    },
+    {
+      "questionId" : 36257132,
+      "title" : "When should I use Option.empty[A] and when should I use None in Scala?",
+      "tags" : [
+        "scala",
+        "scala-option"
+      ],
+      "score" : 18,
+      "isAnswered" : true,
+      "viewCount" : 19211,
+      "link" : "https://stackoverflow.com/questions/36257132/when-should-i-use-option-emptya-and-when-should-i-use-none-in-scala"
+    },
+    {
+      "questionId" : 76134903,
+      "title" : "Error while updating scylladb schema using Liquibase Migration Tool in Intellij Idea",
+      "tags" : [
+        "scala",
+        "liquibase",
+        "scylla"
+      ],
+      "score" : 0,
+      "isAnswered" : true,
+      "viewCount" : 160,
+      "link" : "https://stackoverflow.com/questions/76134903/error-while-updating-scylladb-schema-using-liquibase-migration-tool-in-intellij"
+    },
+    {
+      "questionId" : 79946016,
+      "title" : "Why does sbt pull scala-library-2.13 into classpath of a scala 3 project",
+      "tags" : [
+        "scala",
+        "sbt"
+      ],
+      "score" : -1,
+      "isAnswered" : true,
+      "viewCount" : 86,
+      "link" : "https://stackoverflow.com/questions/79946016/why-does-sbt-pull-scala-library-2-13-into-classpath-of-a-scala-3-project"
+    },
+    {
+      "questionId" : 79945895,
+      "title" : "Cats Effect: shared `mutable.Map` stays empty after `parUnorderedTraverse`",
+      "tags" : [
+        "scala",
+        "parallel-processing",
+        "cats-effect"
+      ],
+      "score" : 1,
+      "isAnswered" : true,
+      "viewCount" : 74,
+      "link" : "https://stackoverflow.com/questions/79945895/cats-effect-shared-mutable-map-stays-empty-after-parunorderedtraverse"
+    },
+    {
+      "questionId" : 33584550,
+      "title" : "Spark Job failing with exit status 15",
+      "tags" : [
+        "scala",
+        "hadoop",
+        "apache-spark"
+      ],
+      "score" : 5,
+      "isAnswered" : false,
+      "viewCount" : 19096,
+      "link" : "https://stackoverflow.com/questions/33584550/spark-job-failing-with-exit-status-15"
+    },
+    {
+      "questionId" : 61972044,
+      "title" : "how to install scala plugin for latest eclipse ide (version 2020-03)",
+      "tags" : [
+        "eclipse",
+        "scala",
+        "eclipse-plugin"
+      ],
+      "score" : 4,
+      "isAnswered" : true,
+      "viewCount" : 8658,
+      "link" : "https://stackoverflow.com/questions/61972044/how-to-install-scala-plugin-for-latest-eclipse-ide-version-2020-03"
+    }
+  ],
+  "hasMore" : true,
+  "quotaMax" : 300,
+  "quotaRemaining" : 282
+}
